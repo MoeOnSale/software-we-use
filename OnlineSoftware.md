@@ -179,3 +179,10 @@
 > #Markdown# #免费# #工具# #本地处理#
 
 
+#### [SpokesX 视频封面对比度与 HTML5 Poster 预检器](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker)
+
+> 在浏览器纯本地计算视频封面叠加文字与 Porter-Duff 半透明遮罩的 WCAG 2.1/2.2 AA/AAA 对比度，模拟 6 大平台裁切与角标遮挡，并导出零 CLS 的 HTML5 `<video poster>` 与 LCP 预加载代码，无需注册或上传文件。
+>
+> #视频封面# #WCAG无障碍# #前端性能# #免费# #工具# #本地处理#
+>
+> 相关链接：[SpokesX 16 款免登录音视频在线工具集](https://www.spokesx.com/tools)
